@@ -1,39 +1,39 @@
 import ogImageSrc from "@images/social.png";
 
 export const SITE = {
-  title: "ScrewFast",
-  tagline: "Top-quality Hardware Tools",
-  description: "ScrewFast offers top-tier hardware tools and expert construction services to meet all your project needs. Start exploring and contact our sales team for superior quality and reliability.",
-  description_short: "ScrewFast offers top-tier hardware tools and expert construction services to meet all your project needs.",
-  url: "https://screwfast.uk",
-  author: "Emil Gulamov",
+  title: "Escayolas Ferrer",
+  tagline: "Especialistas en pladur, escayola y sistemas SATE",
+  description:
+    "Escayolas Ferrer es una empresa de pladur especializada en instalación de placas de yeso laminado, techos continuos y desmontables, tabiquería seca, trasdosados, aislamiento térmico y acústico, sistemas SATE y reformas interiores.",
+  description_short:
+    "Empresa de pladur, escayola y aislamiento térmico/acústico para viviendas, oficinas y locales comerciales.",
+  url: "https://escayolasferrer.es",
+  author: "Escayolas Ferrer",
 };
 
 export const SEO = {
-  title: SITE.title,
-  description: SITE.description,
+  title: "Escayolas Ferrer | Empresa de pladur, yeso laminado y sistemas SATE",
+  description:
+    "Instalación de pladur, placas de yeso laminado, techos de pladur, tabiquería seca, trasdosados, aislamiento térmico exterior y sistemas SATE. Solicita presupuesto sin compromiso en Escayolas Ferrer.",
   structuredData: {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    inLanguage: "en-US",
-    "@id": SITE.url,
-    url: SITE.url,
+    "@type": "LocalBusiness",
     name: SITE.title,
+    url: SITE.url,
     description: SITE.description,
-    isPartOf: {
-      "@type": "WebSite",
-      url: SITE.url,
-      name: SITE.title,
-      description: SITE.description,
-    },
+    image: `${SITE.url}/social.png`,
+    areaServed: "Valencia",
+    telephone: "+34 960 000 000",
+    email: "info@escayolasferrer.es",
   },
 };
 
 export const OG = {
-  locale: "en_US",
+  locale: "es_ES",
   type: "website",
   url: SITE.url,
-  title: `${SITE.title}: : Hardware Tools & Construction Services`,
-  description: "Equip your projects with ScrewFast's top-quality hardware tools and expert construction services. Trusted by industry leaders, ScrewFast offers simplicity, affordability, and reliability. Experience the difference with user-centric design and cutting-edge tools. Start exploring now!",
+  title: "Escayolas Ferrer | Instalación de pladur y aislamiento SATE",
+  description:
+    "Empresa de pladur y escayola para reformas interiores, techos de yeso laminado, tabiquería seca y aislamiento térmico exterior con sistema SATE.",
   image: ogImageSrc,
 };

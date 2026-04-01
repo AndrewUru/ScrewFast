@@ -1,38 +1,37 @@
-// An array of links for navigation bar
 const navBarLinks = [
-  { name: "Home", url: "/" },
-  { name: "Products", url: "/products" },
-  { name: "Services", url: "/services" },
-  { name: "Blog", url: "/blog" },
-  { name: "Contact", url: "/contact" },
+  { name: "Inicio", url: "/" },
+  { name: "Servicios", url: "/#servicios" },
+  { name: "Proyectos", url: "/#proyectos" },
+  { name: "SATE", url: "/#sate" },
+  { name: "Contacto", url: "/#contacto" },
 ];
-// An array of links for footer
+
 const footerLinks = [
   {
-    section: "Ecosystem",
+    section: "Empresa",
     links: [
-      { name: "Documentation", url: "/welcome-to-docs/" },
-      { name: "Tools & Equipment", url: "/products" },
-      { name: "Construction Services", url: "/services" },
+      { name: "Sobre nosotros", url: "/#nosotros" },
+      { name: "Ventajas", url: "/#ventajas" },
+      { name: "Testimonios", url: "/#testimonios" },
     ],
   },
   {
-    section: "Company",
+    section: "Servicios",
     links: [
-      { name: "About us", url: "#" },
-      { name: "Blog", url: "/blog" },
-      { name: "Careers", url: "#" },
-      { name: "Customers", url: "#" },
+      { name: "Instalación de pladur", url: "/#servicios" },
+      { name: "Techos de pladur", url: "/#servicios" },
+      { name: "Sistemas SATE", url: "/#sate" },
+      { name: "Reformas interiores", url: "/#servicios" },
     ],
   },
 ];
-// An object of links for social icons
+
 const socialLinks = {
   facebook: "https://www.facebook.com/",
   x: "https://twitter.com/",
-  github: "https://github.com/mearashadowfax/ScrewFast",
-  google: "https://www.google.com/",
-  slack: "https://slack.com/",
+  github: "https://www.instagram.com/",
+  google: "https://www.linkedin.com/",
+  slack: "https://wa.me/34600000000",
 };
 
 export default {
